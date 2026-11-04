@@ -252,7 +252,7 @@ export default async function Home() {
           <div className="ofh-disclaimer-slot">
             <DisclaimerFooter />
           </div>
-          <p className="ofh-copy">© {new Date().getFullYear()} Ownfolio LLC</p>
+          <p className="ofh-copy">© {new Date().getFullYear()} Seven Levels Money LLC</p>
         </div>
       </footer>
     </div>

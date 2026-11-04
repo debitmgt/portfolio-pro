@@ -24,7 +24,7 @@ DISCLOSURE = (
     "solely on historical market data. It is not tailored to your objectives, "
     "financial situation, or portfolio, and does not provide investment "
     "advice, legal advice, tax advice, or a recommendation to buy, sell, or "
-    "hold any security. Ownfolio LLC does not act as an investment adviser "
+    "hold any security. Ownfolio does not act as an investment adviser "
     "or broker and does not evaluate the suitability of any security or "
     "strategy for any person. Past performance is not indicative of future "
     "results; investing involves risk, including possible loss of principal."
@@ -45,7 +45,7 @@ def build_post(period_label, month_name, large_rows, mid_rows, small_rows):
 
 ## Top 25 - {month_name}
 
-The 25 highest trailing 1-year total returns in each of three cap tiers - large, mid, and small - from Ownfolio LLC's tracked universe. Same lists every subscriber received.
+The 25 highest trailing 1-year total returns in each of three cap tiers - large, mid, and small - from Ownfolio's tracked universe. Same lists every subscriber received.
 
 ### Large Cap Top {len(large_rows)}
 

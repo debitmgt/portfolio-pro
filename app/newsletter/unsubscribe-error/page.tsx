@@ -1,6 +1,6 @@
 import { NewsletterStatusPage } from '@/components/NewsletterStatusPage'
 
-export const metadata = { title: 'Unsubscribe link invalid — Ownfolio LLC' }
+export const metadata = { title: 'Unsubscribe link invalid — Ownfolio' }
 
 export default function UnsubscribeErrorPage() {
   return (

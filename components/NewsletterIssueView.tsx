@@ -73,7 +73,7 @@ export default function NewsletterIssueView({
         Top 25 — {periodTitle(periodLabel)}
       </h1>
       <p style={{ color: 'var(--muted)', fontSize: 14, marginBottom: 28 }}>
-        The 25 highest trailing 1-year total returns in each of three cap tiers — large, mid, and small — with sector, trailing P/E, and price-to-book for each name, from Ownfolio LLC's tracked universe. Same lists every subscriber received.
+        The 25 highest trailing 1-year total returns in each of three cap tiers — large, mid, and small — with sector, trailing P/E, and price-to-book for each name, from Ownfolio's tracked universe. Same lists every subscriber received.
       </p>
 
       {editorial && (
@@ -172,7 +172,7 @@ export default function NewsletterIssueView({
           Disclosure
         </p>
         <p style={{ fontSize: 11.5, color: 'var(--muted)', lineHeight: 1.6 }}>
-          This newsletter is a general, impersonal publication based solely on historical market data. It is not tailored to your objectives, financial situation, or portfolio, and does not provide investment advice, legal advice, tax advice, or a recommendation to buy, sell, or hold any security. Ownfolio LLC does not act as an investment adviser or broker and does not evaluate the suitability of any security or strategy for any person. Past performance is not indicative of future results; investing involves risk, including possible loss of principal.
+          This newsletter is a general, impersonal publication based solely on historical market data. It is not tailored to your objectives, financial situation, or portfolio, and does not provide investment advice, legal advice, tax advice, or a recommendation to buy, sell, or hold any security. Ownfolio does not act as an investment adviser or broker and does not evaluate the suitability of any security or strategy for any person. Past performance is not indicative of future results; investing involves risk, including possible loss of principal.
         </p>
       </div>
     </div>
