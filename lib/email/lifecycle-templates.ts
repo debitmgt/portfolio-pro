@@ -20,7 +20,7 @@ function wrap(preheader: string, title: string, bodyHtml: string, ctaLabel: stri
     <tr><td align="center">
       <table role="presentation" width="100%" style="max-width:560px;background:#14161c;border:1px solid #2a2d36;border-radius:8px;overflow:hidden;">
         <tr><td style="padding:24px 24px 8px 24px;">
-          <div style="font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:#8a8f9c;font-weight:600;">Ownfolio</div>
+          <div style="font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:#8a8f9c;font-weight:600;">Ownfolio LLC</div>
           <h1 style="margin:8px 0 12px 0;color:#f2f3f5;font-size:20px;">${title}</h1>
           ${bodyHtml}
           <a href="${ctaHref}" style="display:inline-block;margin-top:8px;background:#ff6a00;color:#14161c;font-weight:700;font-size:13px;padding:10px 18px;border-radius:6px;text-decoration:none;">${ctaLabel}</a>
