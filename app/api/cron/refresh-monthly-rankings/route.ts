@@ -37,7 +37,7 @@ const CURATED_UNIVERSE = [
 
   'DOCU', 'TWLO', 'HUBS', 'BOX', 'PCOR', 'ESTC', 'FROG', 'PATH', 'BILL',
   'PAYC', 'MDB', 'DDOG', 'GTLB', 'FRSH', 'APPF', 'BLKB', 'PCTY',
-  'GWRE', 'SPT', 'DBX', 'NCNO', 'DV',
+  'GWRE', 'SPT', 'DBX', 'NCNO',
   'DECK', 'ULTA', 'FIVE', 'YETI', 'RH', 'WSM', 'CHWY', 'ETSY', 'W', 'TXRH',
   'CROX', 'LEVI', 'BURL', 'CAKE', 'WING', 'SHAK', 'DPZ', 'BJRI',
 
@@ -49,16 +49,16 @@ const CURATED_UNIVERSE = [
   'JANX', 'ARWR', 'KRYS', 'BEAM', 'NTLA', 'EDIT', 'CRSP',
   'RXRX', 'RCUS', 'DNLI', 'MIRM', 'PCVX', 'ACAD',
   'YEXT', 'PRGS', 'SPSC', 'QLYS', 'BAND', 'ASAN', 
-  'AMPL', 'DOMO',
+  'AMPL',
 
   'BOOT', 'SFIX', 'OLLI', 'PLAY', 'CATO',
 
-  'TXT', 'CR', 'ITT', 'ATKR',
+  'TXT', 'CR', 'ITT',
   'CRK', 'SM', 'MTDR',
 
   'EGHT', 'NABL', 'DGII', 'MITK', 'CCSI', 'OSPN', 'KLTR', 'EVCM', 'APPN',
   'IRWD', 'ARQT', 'CDNA', 'NRIX', 'KURA', 'IOVA', 'ORIC', 'SRRK', 'ARDX', 'ANAB',
-  'ZUMZ', 'PTLO', 'JACK', 'HZO', 'LOVE',
+  'ZUMZ', 'PTLO', 'JACK', 'LOVE',
   'MYE',
 ]
 
